@@ -1,0 +1,104 @@
+# Build outputs
+bin/
+obj/
+out/
+publish/
+
+# Visual Studio and Rider
+.vs/
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# NuGet and dotnet artifacts
+packages/
+*.nupkg
+artifacts/
+project.lock.json
+.nuget/
+.dotnet/
+
+# ASP.NET Core / dotnet user secrets
+appsettings.Development.json
+secrets.json
+secrets.*.json
+
+# Logs, DBs, and local files
+*.log
+*.sqlite
+*.db
+local.settings.json
+.env
+*.local
+
+# Test results / coverage
+TestResults/
+coverage/
+*.coverage
+*.coveragexml
+*.trx
+
+# Rider/IDE files
+*.iml
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Optional: publish output
+*_PublishedWebsites/
+```// filepath: /home/thiago/SoccerStats/.gitignore
+# Build outputs
+bin/
+obj/
+out/
+publish/
+
+# Visual Studio and Rider
+.vs/
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# NuGet and dotnet artifacts
+packages/
+*.nupkg
+artifacts/
+project.lock.json
+.nuget/
+.dotnet/
+
+# ASP.NET Core / dotnet user secrets
+appsettings.Development.json
+secrets.json
+secrets.*.json
+
+# Logs, DBs, and local files
+*.log
+*.sqlite
+*.db
+local.settings.json
+.env
+*.local
+
+# Test results / coverage
+TestResults/
+coverage/
+*.coverage
+*.coveragexml
+*.trx
+
+# Rider/IDE files
+*.iml
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db

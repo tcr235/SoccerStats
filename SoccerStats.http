@@ -1,0 +1,6 @@
+@SoccerStats_HostAddress = http://localhost:5014
+
+GET {{SoccerStats_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
